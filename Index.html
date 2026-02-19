@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cloudeleven | Handmade Crochet Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#fff7fb;color:#333}
+header{background:linear-gradient(135deg,#ff9ecf,#ffc2e2);padding:30px 20px;text-align:center;color:white}
+header h1{font-size:2.5rem}
+header p{font-size:1.1rem;margin-top:8px}
+nav{background:white;display:flex;justify-content:center;gap:25px;padding:15px;border-bottom:1px solid #eee;position:sticky;top:0}
+nav a{text-decoration:none;color:#ff4da6;font-weight:600}
+.section{padding:40px 20px;text-align:center}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:20px}
+.card{background:white;border-radius:16px;padding:15px;box-shadow:0 4px 12px rgba(0,0,0,0.08);transition:0.3s}
+.card:hover{transform:translateY(-5px)}
+.price{color:#ff4da6;font-weight:600;margin:8px 0}
+button{background:#ff4da6;color:white;border:none;padding:10px 15px;border-radius:8px;cursor:pointer;font-weight:600}
+button:hover{background:#e63e93}
+.about, .contact{max-width:700px;margin:auto;line-height:1.6}
+footer{background:#333;color:white;text-align:center;padding:20px;margin-top:40px}
+.badge{background:#e8fff1;color:#1c9c57;padding:6px 12px;border-radius:20px;font-size:0.85rem;display:inline-block;margin-top:10px}
+</style>
+</head><body><header>
+  <h1>Cloudeleven</h1>
+  <p>Small things, great happiness</p>
+  <div class="badge">Cash on Delivery Available Across India</div>
+</header><nav>
+  <a href="#home">Home</a>
+  <a href="#shop">Shop</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav><section id="home" class="section">
+  <h2>Welcome to Cloudeleven</h2>
+  <p>Handmade crochet creations crafted with love by Prathita & Yashica (Est. 2026).</p>
+</section><section id="shop" class="section">
+  <h2>Shop Our Crochet Collection</h2>
+  <div class="products"><div class="card">
+  <h3>Mini Teddy Bear</h3>
+  <p class="price">₹199</p>
+  <button onclick="orderProduct('Mini Teddy Bear - ₹199')">Order COD</button>
+</div>
+
+<div class="card">
+  <h3>Sunflower Crochet</h3>
+  <p class="price">₹149</p>
+  <button onclick="orderProduct('Sunflower Crochet - ₹149')">Order COD</button>
+</div>
+
+<div class="card">
+  <h3>Granny Square Tote Bag</h3>
+  <p class="price">₹899</p>
+  <button onclick="orderProduct('Granny Square Tote Bag - ₹899')">Order COD</button>
+</div>
+
+<div class="card">
+  <h3>Heart Keychain</h3>
+  <p class="price">₹79</p>
+  <button onclick="orderProduct('Heart Keychain - ₹79')">Order COD</button>
+</div>
+
+<div class="card">
+  <h3>Flower Headband</h3>
+  <p class="price">₹149</p>
+  <button onclick="orderProduct('Flower Headband - ₹149')">Order COD</button>
+</div>
+
+<div class="card">
+  <h3>Crochet Coaster Set</h3>
+  <p class="price">₹199</p>
+  <button onclick="orderProduct('Crochet Coaster Set - ₹199')">Order COD</button>
+</div>
+
+<!-- Duplicate and edit cards to add all 150 products -->
+
+  </div>
+</section><section id="about" class="section about">
+  <h2>About Us</h2>
+  <p>
+    Cloudeleven is a handmade crochet brand founded in 2026 by Prathita and Yashica. 
+    We create cute, aesthetic, and high-quality crochet products made with love and care. 
+    Our goal is to bring joy through affordable handmade creations, from plushies and flowers to bags and accessories. 
+    Every item is unique and crafted carefully to ensure softness, durability, and happiness in every stitch.
+  </p>
+</section><section id="contact" class="section contact">
+  <h2>Contact Us</h2>
+  <p>Email: prathitapradeep@gmail.com</p>
+  <p>Phone: +91 8050563508</p>
+  <p>Payment Method: Cash on Delivery Only</p>
+</section><footer>
+  <p>© 2026 Cloudeleven | Founded by Prathita & Yashica</p>
+  <p>Handmade with Love 🧶</p>
+</footer><script>
+function orderProduct(productName){
+  const phone = '918050563508';
+  const message = encodeURIComponent('Hello! I want to order: ' + productName + ' (Cash on Delivery)');
+  window.open('https://wa.me/' + phone + '?text=' + message, '_blank');
+}
+</script></body>
+</html>
